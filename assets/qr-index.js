@@ -1,5 +1,6 @@
 'use strict';
     const PAGES = [
+    { "file": "SCR-000_welcome.html", "code": "SCR-000", "title": "ウェルカム" },
     { "file": "SCR-100_bet.html", "code": "SCR-100", "title": "車券購入" },
     { "file": "SCR-200_keirin.html", "code": "SCR-200", "title": "競輪予想" },
     { "file": "SCR-210_racecardkeirin.html", "code": "SCR-210", "title": "競輪出走表" },

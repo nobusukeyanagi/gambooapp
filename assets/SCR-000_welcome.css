@@ -1,0 +1,127 @@
+@charset "UTF-8";
+/* SCR-000: shared unauthenticated entry screen. All visual values use design.css directly. */
+.welcome {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  background: var(--c-gray-5);
+  padding: calc(2 * var(--space-12));
+}
+.welcome-content {
+  width: min(100%, var(--w-dialog));
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: calc(3 * var(--space-12));
+}
+.welcome-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-12);
+}
+.welcome-brand {
+  font-size: var(--fs-20);
+  font-weight: var(--fw-strong);
+  color: var(--c-gold);
+}
+.welcome-tagline {
+  font-size: var(--fs-18);
+  font-weight: var(--fw-strong);
+  color: var(--c-gray-1);
+}
+.welcome-sports {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  gap: calc(2 * var(--space-12));
+  margin-block: var(--space-12);
+}
+.welcome-sport {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-strong);
+}
+.welcome-sport svg {
+  display: block;
+  width: calc(2 * var(--nav-icon-size));
+  height: calc(2 * var(--nav-icon-size));
+  fill: currentColor;
+}
+.welcome-keirin { color: var(--c-keirin); }
+.welcome-auto { color: var(--c-auto); }
+.welcome-description {
+  color: var(--c-gray-2);
+  font-size: var(--fs-14);
+  line-height: 1.75;
+}
+.welcome-actions {
+  position: relative;
+  display: grid;
+  gap: var(--space-12);
+}
+.welcome-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: var(--h-tab);
+  padding: var(--space-8) var(--space-12);
+  border: var(--line-thin) solid var(--c-gold);
+  border-radius: var(--r-9);
+  box-shadow: var(--e1);
+  font: var(--fw-strong) var(--fs-16)/1.5 var(--ff-ui);
+  cursor: pointer;
+}
+.welcome-primary {
+  color: var(--c-gray-5);
+  background: var(--c-gold);
+}
+.welcome-secondary {
+  color: var(--c-gold);
+  background: var(--c-gray-5);
+}
+.welcome-status {
+  position: absolute;
+  top: 100%;
+  width: 100%;
+  padding-top: var(--space-4);
+  color: var(--c-gray-2);
+  font-size: var(--fs-12);
+}
+.welcome-footer {
+  display: grid;
+  gap: var(--space-4);
+  font-size: var(--fs-12);
+  color: var(--c-gray-2);
+}
+.welcome-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8) var(--space-12);
+  margin-bottom: var(--space-8);
+}
+.welcome-links button {
+  border: 0;
+  padding: var(--space-4) 0;
+  background: transparent;
+  color: var(--c-gray-2);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: var(--space-2);
+  cursor: pointer;
+}
+.welcome button:focus-visible {
+  outline: var(--line-thick) solid var(--c-purple);
+  outline-offset: var(--space-2);
+}
+@media (max-width: 640px) {
+  .welcome { padding-inline: calc(var(--space-12) + var(--space-8)); }
+}

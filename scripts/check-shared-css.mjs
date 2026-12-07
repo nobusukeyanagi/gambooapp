@@ -11,7 +11,7 @@ import postcss from 'postcss';
 const root = process.cwd();
 const shared = ['racecard.css'];
 const screenNames = ['SCR-210_racecardkeirin.html', 'SCR-310_racecardautorace.html'];
-const allScreens = ['SCR-100_bet.html', 'SCR-200_keirin.html', ...screenNames,
+const allScreens = ['SCR-000_welcome.html', 'SCR-100_bet.html', 'SCR-200_keirin.html', ...screenNames,
   'SCR-300_autorace.html', 'SCR-400_campaign.html', 'SCR-500_mypage.html', 'index.html'];
 const allAssets = new Set(await readdir(path.join(root, 'assets')));
 const allCSS = [...allAssets].filter(filename => filename.endsWith('.css')).sort();
@@ -136,6 +136,7 @@ for (const screen of allScreens) {
     .map(match => ({ file: match[1], version: match[2] || '', type: 'js' }));
   const pageSpecific = {
     'index.html': 'index.css',
+    'SCR-000_welcome.html': 'SCR-000_welcome.css',
     'SCR-100_bet.html': 'SCR-100_bet.css',
     'SCR-210_racecardkeirin.html': 'SCR-210_racecardkeirin.css',
     'SCR-310_racecardautorace.html': 'SCR-310_racecardautorace.css',
