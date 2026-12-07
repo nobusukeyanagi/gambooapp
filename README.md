@@ -7,7 +7,6 @@
 | ファイル | 画面 |
 | --- | --- |
 | `index.html` | 全画面のQRコード一覧 |
-| `SCR-000_welcome.html` | ウェルカム（未ログイン時画面案） |
 | `SCR-100_bet.html` | 車券購入 |
 | `SCR-200_keirin.html` | 競輪予想 |
 | `SCR-210_racecardkeirin.html` | 競輪出走表 |
@@ -15,6 +14,7 @@
 | `SCR-310_racecardautorace.html` | オートレース出走表 |
 | `SCR-400_campaign.html` | キャンペーン |
 | `SCR-500_mypage.html` | マイページ |
+| `SCR-601_welcome.html` | ウェルカム（未ログイン時画面案） |
 
 ## ディレクトリ
 

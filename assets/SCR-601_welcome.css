@@ -1,5 +1,5 @@
 @charset "UTF-8";
-/* SCR-000: shared unauthenticated entry screen. All visual values use design.css directly. */
+/* SCR-601: shared unauthenticated entry screen. All visual values use design.css directly. */
 .welcome {
   min-height: 100vh;
   min-height: 100dvh;

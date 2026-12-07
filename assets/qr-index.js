@@ -1,6 +1,5 @@
 'use strict';
     const PAGES = [
-    { "file": "SCR-000_welcome.html", "code": "SCR-000", "title": "ウェルカム" },
     { "file": "SCR-100_bet.html", "code": "SCR-100", "title": "車券購入" },
     { "file": "SCR-200_keirin.html", "code": "SCR-200", "title": "競輪予想" },
     { "file": "SCR-210_racecardkeirin.html", "code": "SCR-210", "title": "競輪出走表" },
@@ -8,7 +7,8 @@
     { "file": "SCR-310_racecardautorace.html", "code": "SCR-310", "title": "オートレース出走表" },
     { "file": "SCR-400_campaign.html", "code": "SCR-400", "title": "キャンペーン" },
     { "file": "SCR-500_mypage.html", "code": "SCR-500", "title": "マイページ" },
-    { "file": "SCR-600_update.html", "code": "SCR-600", "title": "ダイアログ" }
+    { "file": "SCR-600_update.html", "code": "SCR-600", "title": "ダイアログ" },
+    { "file": "SCR-601_welcome.html", "code": "SCR-601", "title": "ウェルカム" }
   ];
     // This is a client-side display gate only, not HTTP Basic authentication.
     // GitHub Pages is static; the original HTML files can still be opened directly.
