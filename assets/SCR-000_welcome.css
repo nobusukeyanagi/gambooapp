@@ -107,7 +107,7 @@
   gap: var(--space-8) var(--space-12);
   margin-bottom: var(--space-8);
 }
-.welcome-links button {
+.welcome-links a {
   border: 0;
   padding: var(--space-4) 0;
   background: transparent;
@@ -117,7 +117,7 @@
   text-underline-offset: var(--space-2);
   cursor: pointer;
 }
-.welcome button:focus-visible {
+.welcome :is(button, a):focus-visible {
   outline: var(--line-thick) solid var(--c-purple);
   outline-offset: var(--space-2);
 }
