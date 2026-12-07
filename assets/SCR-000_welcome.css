@@ -21,9 +21,12 @@
   gap: var(--space-12);
 }
 .welcome-brand {
-  font-size: var(--fs-20);
-  font-weight: var(--fw-strong);
-  color: var(--c-gold);
+  width: min(100%, calc(6 * var(--h-control)));
+}
+.welcome-brand img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 .welcome-tagline {
   font-size: var(--fs-18);
