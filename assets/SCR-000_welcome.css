@@ -5,7 +5,6 @@
   min-height: 100dvh;
   display: grid;
   place-items: center;
-  background: var(--c-gray-5);
   padding: calc(2 * var(--space-12));
 }
 .welcome-content {
